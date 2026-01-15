@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Expo: Start",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/.bin/expo",
+      "args": ["start"],
+      "console": "integratedTerminal",
+      "outFiles": ["${workspaceFolder}/.expo/**/*.js"],
+      "runtimeArgs": ["--nolazy"]
+    }
+  ]
+}
